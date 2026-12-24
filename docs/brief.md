@@ -1,3 +1,6 @@
+## Sumber Dataset
+[Deskripsi Dataset Berka](https://webpages.charlotte.edu/mirsad/itcs6265/group1/domain.html)
+
 ## Konteks Bisnis
 
 | Variabel | Deskripsi |
