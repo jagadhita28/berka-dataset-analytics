@@ -10,4 +10,4 @@ Status pinjaman mengacu pada variabel `status` dalam tabel `loan`dataset Berka, 
 
 ## Metrik
 1. **Gagal Bayar** = status B dibagi (A + B), dihitung pada 234 pinjaman selesai.
-2. **Tunggakan** = status D dibagi (C + D), dihitung pada 448 pinjaman berjalan.
+2. **Menunggak** = status D dibagi (C + D), dihitung pada 448 pinjaman berjalan.
