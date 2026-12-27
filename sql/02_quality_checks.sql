@@ -18,6 +18,7 @@ where a12 !~ '^[0-9.]+$' or a15 !~ '^[0-9.]+$';
 
 -- 4. Proporsi nilai kosong pada kolom transaksi (persentase)
 select
+	round(100.0 * count(*) filter (where nullif(trim(operation), '') is null) / count(*), 2) as pct_operation_kosong,
 	round(100.0 * count(*) filter (where nullif(trim(k_symbol), '') is null) / count(*), 2) as pct_k_symbol_kosong,
 	round(100.0 * count(*) filter (where nullif(trim(bank), '') is null) / count(*), 2) as pct_bank_kosong
 from berka.stg_trans;
