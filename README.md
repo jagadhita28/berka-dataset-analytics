@@ -60,7 +60,7 @@ Portofolio berisi 682 pinjaman senilai 103,3 juta CZK, dicairkan Juli 1993 sampa
 
 ### 2. Gagal Bayar menurut Durasi dan Wilayah
 
-![Gagal bayar menurut durasi](notebooks/gagal_bayar_per_durasi_bulan.html)
+![Gagal bayar menurut durasi](docs/gagal-bayar-pinjaman-menurut-durasi.png)
 
 | Durasi (bulan) | Pinjaman selesai | Gagal | Tingkat | Interval Wilson 95% |
 |---:|---:|---:|---:|---|
