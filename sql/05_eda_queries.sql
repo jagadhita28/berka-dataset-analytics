@@ -1,3 +1,11 @@
+-- Komposisi portofolio menurut status
+select status, count(*) as n_pinjaman,
+	round(100.0 * count(*) / sum(count(*)) over (), 1) as pct_pinjaman,
+	sum(amount) as nilai_czk,
+	round(100.0 * sum(amount) / sum(sum(amount)) over(), 1) as pct_nilai
+from berka.loan
+group by status 
+order by status;
 
 -- Q1. Gagal bayar pada pinjaman selesai menurut durasi
 select duration_months ,
