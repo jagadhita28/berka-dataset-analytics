@@ -64,5 +64,4 @@ select count(*) as n_selesai,
 	count(*) filter (where loan_date < '1996-01-01') as sebelum_1996
 from berka.loan_features
 where is_finished;
-where is_finished 
 
