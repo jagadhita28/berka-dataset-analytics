@@ -49,4 +49,20 @@ where lf.is_finished
 group by lf.status
 order by lf.status;
 
+-- Q5. Sebaran tahun pinjaman selesai, untuk menilai fitur distrik bertahun 1995 dan 1996
+select extract(year from loan_date)::int as tahun_pinjaman,
+	count(*) as n_selesai,
+	count(*) filter (where is_default) as n_gagal
+from berka.loan_features
+where is_finished
+group by 1
+order by 1;
+
+-- Q6. Ringkasan: pinjaman selesai yang diberikan sebelum tahun statistik distrik
+select count(*) as n_selesai,
+	count(*) filter (where loan_date < '1995-01-01') as sebelum_1995,
+	count(*) filter (where loan_date < '1996-01-01') as sebelum_1996
+from berka.loan_features
+where is_finished;
+where is_finished 
 
